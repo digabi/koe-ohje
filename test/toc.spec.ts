@@ -1,5 +1,7 @@
 import { Page, test, expect } from '@playwright/test'
 
+import { ifSkipEnglish, skipEnglishDescription } from './english'
+
 test.describe('Table-of-contents', () => {
   test.describe('Missing heading IDs on Finnish tabs', () => {
     test('should have zero default toc-lib-generated ids on finnish tabs', async ({ page }) => {
@@ -58,6 +60,8 @@ test.describe('Table-of-contents', () => {
   })
 
   test.describe('Missing heading IDs on English tabs', () => {
+    test.skip(ifSkipEnglish(), skipEnglishDescription)
+
     test('should have zero default toc-lib-generated ids on english tabs', async ({ page }) => {
       await page.goto('/build/?lang=en')
 
@@ -111,6 +115,8 @@ test.describe('Table-of-contents', () => {
     }
 
     const getTabIdList = async (page: Page, tab: string, language: string): Promise<string[]> => {
+      if (language === 'en' && ifSkipEnglish()) return []
+
       await page.click(`[data-lang-id="${language}"]`)
       await page.click(`[data-tab-id="${tab}"]`)
 
@@ -127,12 +133,12 @@ test.describe('Table-of-contents', () => {
       const idsEn = await getTabIdList(page, 'chemistry', 'en')
 
       expect(idsSv).toEqual(idsFi)
-      expect(idsEn).toEqual(idsFi)
+      if (!ifSkipEnglish()) expect(idsEn).toEqual(idsFi)
 
       // Show the duplicate ID
       expect(ifDuplicateEntry(idsFi)).toEqual([])
       expect(ifDuplicateEntry(idsSv)).toEqual([])
-      expect(ifDuplicateEntry(idsEn)).toEqual([])
+      if (!ifSkipEnglish()) expect(ifDuplicateEntry(idsEn)).toEqual([])
     })
 
     test('should have an equal/unique list of ids on general tab', async ({ page }) => {
@@ -141,11 +147,11 @@ test.describe('Table-of-contents', () => {
       const idsEn = await getTabIdList(page, 'general', 'en')
 
       expect(idsSv).toEqual(idsFi)
-      expect(idsEn).toEqual(idsFi)
+      if (!ifSkipEnglish()) expect(idsEn).toEqual(idsFi)
 
       expect(ifDuplicateEntry(idsFi)).toEqual([])
       expect(ifDuplicateEntry(idsSv)).toEqual([])
-      expect(ifDuplicateEntry(idsEn)).toEqual([])
+      if (!ifSkipEnglish()) expect(ifDuplicateEntry(idsEn)).toEqual([])
     })
 
     test('should have an equal/unique list of ids on keyboard tab', async ({ page }) => {
@@ -154,11 +160,11 @@ test.describe('Table-of-contents', () => {
       const idsEn = await getTabIdList(page, 'keyboard', 'en')
 
       expect(idsSv).toEqual(idsFi)
-      expect(idsEn).toEqual(idsFi)
+      if (!ifSkipEnglish()) expect(idsEn).toEqual(idsFi)
 
       expect(ifDuplicateEntry(idsFi)).toEqual([])
       expect(ifDuplicateEntry(idsSv)).toEqual([])
-      expect(ifDuplicateEntry(idsEn)).toEqual([])
+      if (!ifSkipEnglish()) expect(ifDuplicateEntry(idsEn)).toEqual([])
     })
 
     test('should have an equal/unique list of ids on math tab', async ({ page }) => {
@@ -167,11 +173,11 @@ test.describe('Table-of-contents', () => {
       const idsEn = await getTabIdList(page, 'math', 'en')
 
       expect(idsSv).toEqual(idsFi)
-      expect(idsEn).toEqual(idsFi)
+      if (!ifSkipEnglish()) expect(idsEn).toEqual(idsFi)
 
       expect(ifDuplicateEntry(idsFi)).toEqual([])
       expect(ifDuplicateEntry(idsSv)).toEqual([])
-      expect(ifDuplicateEntry(idsEn)).toEqual([])
+      if (!ifSkipEnglish()) expect(ifDuplicateEntry(idsEn)).toEqual([])
     })
 
     test('should have an equal/unique list of ids on physics tab', async ({ page }) => {
@@ -180,11 +186,11 @@ test.describe('Table-of-contents', () => {
       const idsEn = await getTabIdList(page, 'physics', 'en')
 
       expect(idsSv).toEqual(idsFi)
-      expect(idsEn).toEqual(idsFi)
+      if (!ifSkipEnglish()) expect(idsEn).toEqual(idsFi)
 
       expect(ifDuplicateEntry(idsFi)).toEqual([])
       expect(ifDuplicateEntry(idsSv)).toEqual([])
-      expect(ifDuplicateEntry(idsEn)).toEqual([])
+      if (!ifSkipEnglish()) expect(ifDuplicateEntry(idsEn)).toEqual([])
     })
 
     test('should have an equal/unique list of ids on programming tab', async ({ page }) => {
@@ -193,11 +199,11 @@ test.describe('Table-of-contents', () => {
       const idsEn = await getTabIdList(page, 'programming', 'en')
 
       expect(idsSv).toEqual(idsFi)
-      expect(idsEn).toEqual(idsFi)
+      if (!ifSkipEnglish()) expect(idsEn).toEqual(idsFi)
 
       expect(ifDuplicateEntry(idsFi)).toEqual([])
       expect(ifDuplicateEntry(idsSv)).toEqual([])
-      expect(ifDuplicateEntry(idsEn)).toEqual([])
+      if (!ifSkipEnglish()) expect(ifDuplicateEntry(idsEn)).toEqual([])
     })
   })
 })

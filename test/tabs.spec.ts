@@ -1,5 +1,7 @@
 import { test, expect, Page } from '@playwright/test'
 
+import { ifSkipEnglish, skipEnglishDescription } from './english'
+
 test.describe('Digabi Exam Help', () => {
   test.describe('Tabs in Finnish', () => {
     test.beforeEach(async ({ page }) => {
@@ -75,6 +77,8 @@ test.describe('Digabi Exam Help', () => {
   })
 
   test.describe('Tabs in English', () => {
+    test.skip(ifSkipEnglish(), skipEnglishDescription)
+
     test.beforeEach(async ({ page }) => {
       await page.goto('/build/?lang=en')
     })

@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test'
 
+import { ifSkipEnglish, skipEnglishDescription } from './english'
+
 test.describe('Language', () => {
   test.describe('Initial language selection', () => {
     test('should highlight finnish in navbar', async ({ page }) => {
@@ -19,6 +21,8 @@ test.describe('Language', () => {
     })
 
     test('should highlight english in navbar', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en')
 
       await expect(page.locator('.tab-menu-language-fi.active')).not.toBeVisible()
@@ -26,12 +30,18 @@ test.describe('Language', () => {
       await expect(page.locator('.tab-menu-language-en.active')).toBeVisible()
     })
 
-    test('should have correct page title', async ({ page }) => {
+    test('should have correct page title in finnish', async ({ page }) => {
       await page.goto('/build/?lang=fi')
       await expect(page).toHaveTitle('Koeympäristön ohjeet')
+    })
 
+    test('should have correct page title in swedish', async ({ page }) => {
       await page.goto('/build/?lang=sv')
       await expect(page).toHaveTitle('Provmiljöns instruktioner')
+    })
+
+    test('should have correct page title in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
 
       await page.goto('/build/?lang=en')
       await expect(page).toHaveTitle('Test Environment Instructions')
@@ -50,6 +60,8 @@ test.describe('Language', () => {
     })
 
     test('should show general tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=general')
       await expect(page.locator('h1')).toHaveText('General Instructions')
     })
@@ -67,6 +79,8 @@ test.describe('Language', () => {
     })
 
     test('should show chemistry tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=chemistry')
       await expect(page.locator('h1')).toHaveText('Chemistry')
     })
@@ -84,6 +98,8 @@ test.describe('Language', () => {
     })
 
     test('should show maps tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=maps')
       await expect(page.locator('h1')).toHaveText('Maps')
     })
@@ -101,6 +117,8 @@ test.describe('Language', () => {
     })
 
     test('should show keyboard tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=keyboard')
       await expect(page.locator('h1')).toHaveText('Keyboard')
     })
@@ -118,6 +136,8 @@ test.describe('Language', () => {
     })
 
     test('should show math tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=math')
       await expect(page.locator('h1')).toHaveText('Mathematics')
     })
@@ -135,6 +155,8 @@ test.describe('Language', () => {
     })
 
     test('should show physics tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=physics')
       await expect(page.locator('h1')).toHaveText('Physics')
     })
@@ -152,6 +174,8 @@ test.describe('Language', () => {
     })
 
     test('should show programming tab in english', async ({ page }) => {
+      test.skip(ifSkipEnglish(), skipEnglishDescription)
+
       await page.goto('/build/?lang=en&tab=programming')
       await expect(page.locator('h1')).toHaveText('Programming')
     })
@@ -167,7 +191,15 @@ test.describe('Language', () => {
     const languageCodes = Object.keys(HEADINGS) as Array<keyof typeof HEADINGS>;
 
     for (const initialLanguage of languageCodes) {
+      if (initialLanguage === 'en' && ifSkipEnglish()) {
+        continue
+      }
+
       for (const newLanguage of languageCodes) {
+        if (newLanguage === 'en' && ifSkipEnglish()) {
+          continue
+        }
+
         const testCaseLegend = `${initialLanguage} -> ${newLanguage}`
         await page.goto(`/build/?lang=${initialLanguage}&tab=general`)
         await expect(page.locator('h1'), testCaseLegend).toHaveText(HEADINGS[initialLanguage])

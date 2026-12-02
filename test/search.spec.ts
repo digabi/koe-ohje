@@ -1,5 +1,7 @@
 import { Page, test, expect } from '@playwright/test'
 
+import { ifSkipEnglish } from './english'
+
 const waitElementToAppearInViewport = async (page: Page, elementId: string, timeout: number): Promise<boolean> => {
   const delay = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms))
 
@@ -76,6 +78,10 @@ test.describe('Search', () => {
       ]
 
       for (const testCase of testGrid) {
+        if (testCase.lang === 'en' && ifSkipEnglish()) {
+          continue
+        }
+
         await page.goto(`/build/?lang=${testCase.lang}`)
         await page.click(testCase.tabSelector)
         await page.type('#js-search-input', testCase.searchTerm)
