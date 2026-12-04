@@ -1,5 +1,7 @@
 import { Page, test, expect } from '@playwright/test'
 
+import { ifSkipEnglish } from './english'
+
 const waitElementToAppearInViewport = async (page: Page, elementId: string, timeout: number): Promise<boolean> => {
   const delay = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms))
 
@@ -29,7 +31,7 @@ const waitElementToAppearInViewport = async (page: Page, elementId: string, time
 
 test.describe('Search', () => {
   test.describe('Search finds relevant number of results', () => {
-    test('from finnish and swedish pages', async ({ page }) => {
+    test('from finnish, swedish and english pages', async ({ page }) => {
       const testGrid = [
         {
           lang: 'fi',
@@ -42,6 +44,12 @@ test.describe('Search', () => {
           tabSelector: 'text=FYSIK',
           searchTerm: 'kilogram',
           expectedHits: 6,
+        },
+        {
+          lang: 'en',
+          tabSelector: 'text=INSTRUCTIONS',
+          searchTerm: 'collabora',
+          expectedHits: 2,
         },
         {
           lang: 'fi',
@@ -70,6 +78,10 @@ test.describe('Search', () => {
       ]
 
       for (const testCase of testGrid) {
+        if (testCase.lang === 'en' && ifSkipEnglish()) {
+          continue
+        }
+
         await page.goto(`/build/?lang=${testCase.lang}`)
         await page.click(testCase.tabSelector)
         await page.type('#js-search-input', testCase.searchTerm)
@@ -82,6 +94,9 @@ test.describe('Search', () => {
         }
         if (testCase.lang === 'sv') {
           ariaLabelPrefix = /^Sökresult: /
+        }
+        if (testCase.lang === 'en') {
+          ariaLabelPrefix = /^FIXME:Hakutulos: /
         }
 
         const searchResults = await page.locator('.search-result-item').count()
