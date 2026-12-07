@@ -3,7 +3,7 @@ import { library, dom } from '@fortawesome/fontawesome-svg-core'
 import { faPlay } from '@fortawesome/free-solid-svg-icons/faPlay'
 import { faPause } from '@fortawesome/free-solid-svg-icons/faPause'
 
-import { getCurrentLanguage } from './common/language'
+import { getCurrentLanguage, Language } from './common/language'
 import { mapTilesUrl } from './tabs'
 
 type AudioCtx = {
@@ -35,14 +35,16 @@ const audioResources: AudioResource[] = [
   { id: 'tab-muzak-music-xd', src: 'maddirtmonkey_electronic_happy_song.mp3' },
 ]
 
-const ariaLabelPlay = {
+const ariaLabelPlay: Record<Language, string> = {
   fi: 'Soita',
   sv: 'Spela',
+  en: 'Play',
 }
 
-const ariaLabelPause = {
+const ariaLabelPause: Record<Language, string> = {
   fi: 'Pysäytä',
   sv: 'Pausa',
+  en: 'Pause',
 }
 
 const audioCtx: AudioCtx = {}
