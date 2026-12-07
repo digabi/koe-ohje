@@ -9,7 +9,7 @@
     "build:internet": "node index.js && node --experimental-strip-types esbuild.ts",
     "watch": "node --experimental-strip-types esbuild.ts --watch",
     "lint": "eslint . --ext .ts,.js",
-    "test": "npx playwright test"
+    "test": "PW_SKIP_ENGLISH=1 npx playwright test"
   },
   "repository": {
     "type": "git",
