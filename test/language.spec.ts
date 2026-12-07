@@ -183,12 +183,12 @@ test.describe('Language', () => {
 
   test('Changing language', async ({ page }) => {
     const HEADINGS = {
-      'fi': 'Yleisohjeet',
-      'sv': 'Allmänna instruktioner',
-      'en': 'General Instructions'
+      fi: 'Yleisohjeet',
+      sv: 'Allmänna instruktioner',
+      en: 'General Instructions',
     }
 
-    const languageCodes = Object.keys(HEADINGS) as Array<keyof typeof HEADINGS>;
+    const languageCodes = Object.keys(HEADINGS) as Array<keyof typeof HEADINGS>
 
     for (const initialLanguage of languageCodes) {
       if (initialLanguage === 'en' && ifSkipEnglish()) {
