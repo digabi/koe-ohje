@@ -751,7 +751,8 @@
 		</p>
 		<p lang="sv">För en <em>rät kon</em> gäller att den andra ändpunkten för höjden som dras från konens spets ligger
 			i basytans medelpunkt.</p>
-		<p lang="en">In a <em>right cone</em>, the altitude drawn from the apex meets the base at its centre.</p>
+		<p lang="en">From the apex of a <em>right cone</em>, the other endpoint of the altitude lies at the centre of
+			the base.</p>
 		<img src="../common/images/math/suora-kartio.png" lang="fi" alt="Suora kartio" />
 		<img src="../common/images/math/suora-kartio.png" lang="sv" alt="Rät kon" />
 		<img src="../common/images/math/suora-kartio.png" lang="en" alt="Right cone" />
@@ -1629,7 +1630,7 @@
 		</p>
 		<p lang="en">For the dot product of the vectors \(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) the
 			following holds:</p>
-		\[\overline{\mathrm{v}} \cdot \overline{\mathrm{w}} = \left|\overline{\mathrm{v}}||\overline{\mathrm{w}}\right|\cos \left(\overline{\mathrm{v}}, \overline{\mathrm{w}}\right).\]
+		\[\overline{\mathrm{v}} \cdot \overline{\mathrm{w}} = \left|\overline{\mathrm{v}}\right|\left|\overline{\mathrm{w}}\right|\cos \left(\overline{\mathrm{v}}, \overline{\mathrm{w}}\right).\]
 
 		<p lang="fi">Oletetaan, että \(\overline{\mathrm{v}} \neq \overline{0}\) ja \(\overline{\mathrm{w}} \neq \overline{0}\). Vektorit
 			\(\overline{\mathrm{v}}\) ja \(\overline{\mathrm{w}}\) ovat toisiaan vastaan kohtisuorassa, jos ja vain jos
@@ -1692,7 +1693,7 @@
 			ja \(\overline{\mathrm{w}}\). Oletetaan lisäksi, että
 			\(\overline{\mathrm{v}} \nparallel \overline{\mathrm{w}}\)
 			. Yhtälö</p>
-		<p lang="sv">Anta att punkten \(A\) ligger i planet \(T\) som spänns upp av vektorerna \(\overline{\mathrm{v}}\)
+		<p lang="sv">Anta att punkten \(A\) ligger i planet \(T\), vars riktningsvektorer är \(\overline{\mathrm{v}}\)
 			och \(\overline{\mathrm{w}}\). Anta dessutom att
 			\(\overline{\mathrm{v}} \nparallel \overline{\mathrm{w}}\)
 			. Ekvationen</p>
@@ -1803,6 +1804,7 @@
 				<span lang="sv">Anta att \(n\) är ett heltal. Om funktionen \(f\) är deriverbar, så är</span>
 				<span lang="en">Let \(n\) be an integer. If \(f\) is a differentiable function, then</span>
 				\[\mathrm{D} (f(x))^n = n(f(x))^{n-1}f'(x).\]
+			</li>
 			<li>
 				<span lang="fi">Oletetaan, että funktiot \(f\) ja \(g\) ovat derivoituvia. Yhdistetyn funktion
 					\(g \circ f\) derivaatta on</span>
@@ -2038,7 +2040,7 @@
 		<ul>
 			<li lang="fi">jakauman pistetodennäköisyyksien \(p_i\) summa on 1, eli \(\sum_{i=1}^np_i=1\).</li>
 			<li lang="sv">summan av fördelningens punktsannolikheter \(p_i\) är 1, dvs. \(\sum_{i=1}^np_i=1\).</li>
-			<li lang="en">the sum of the probabilities \(p_i\) of the distribution is 1, that is,
+			<li lang="en">the sum of the point probabilities \(p_i\) of the distribution is 1, that is,
 				\(\sum_{i=1}^np_i=1\).</li>
 
 			<li lang="fi">jakauman kertymäfunktio on \(P(X\le k)=\sum_{i:\,x_i\le k}p_i\).</li>
@@ -2054,7 +2056,7 @@
 
 			<li>
 				<span lang="fi">satunnaismuuttujan \(X\) keskihajonta \(D(X)\) tai \(\sigma\) on</span>
-				<span lang="sv">standardavvikelsen \(D(X)\) eller \(\sigma\)för den stokastiska variabeln \(X\) är</span>
+				<span lang="sv">standardavvikelsen \(D(X)\) eller \(\sigma\) för den stokastiska variabeln \(X\) är</span>
 				<span lang="en">the standard deviation \(D(X)\), or \(\sigma\), of the random variable \(X\) is</span>
 				\(\sqrt{\sum_{i=1}^n p_i\left(x_i-\mu\right)^2}\).
 			</li>
@@ -2075,8 +2077,8 @@
 					<li>
 						<span lang="fi">pistetodennäköisyys on</span>
 						<span lang="sv">punktsannolikheten är</span>
-						<span lang="en">the probability is</span>
-						\(P(X=k)=\binom{n}{k}p^k\left(1-p\right)^{n-k}\), \(k=0,1,\ldots,n\),
+						<span lang="en">the point probability is</span>
+						\(\binom{n}{k}p^k\left(1-p\right)^{n-k}\),
 					</li>
 					<li>\(\mu=np\),</li>
 					<li>\(\sigma=\sqrt{np\left(1-p\right)}\),</li>
@@ -2099,8 +2101,8 @@
 					<li>
 						<span lang="fi">pistetodennäköisyys on</span>
 						<span lang="sv">punktsannolikheten är</span>
-						<span lang="en">the probability is</span>
-						\(P(X=k)=\left(1-p\right)^kp\), \(k=0,1,2,\ldots\),
+						<span lang="en">the point probability is</span>
+						\(\left(p-1\right)^kp\),
 					</li>
 					<li>\(\mu=\frac{1-p}{p}\),</li>
 					<li>\(\sigma=\frac{\sqrt{1-p}}{p}\),</li>
@@ -2133,12 +2135,9 @@
 			<li lang="en">the values of the probability density function \(f\left(x\right)\) are non-negative and
 				\(\int_a^bf\left(x\right)\mathrm{d}x=1\).</li>
 
-			<li lang="fi">satunnaismuuttujan kertymäfunktio \(F(x)\) on \(P(X\le
-				x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
-			<li lang="sv">fördelningsfunktionen \(F(x)\) för den stokastiska variabeln är \(P(X\le
-				x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
-			<li lang="en">the cumulative distribution function \(F(x)\) is \(P(X\le
-				x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
+			<li lang="fi">satunnaismuuttujan kertymäfunktio \(F(x)\) on \(P(X\le x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
+			<li lang="sv">fördelningsfunktionen \(F(x)\) för den stokastiska variabeln är \(P(X\le x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
+			<li lang="en">the cumulative distribution function \(F(x)\) is \(P(X\le x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
 
 			<li lang="fi">jos \(A=\left[c, d\right] \subset I\), niin todennäköisyys \(P\left(A\right)\) on
 				\(\int_c^df\left(x\right)\mathrm{d}x=F\left(d\right)-F\left(c\right)\).</li>
