@@ -249,14 +249,14 @@
 			\[ax+b=0,\]
 			where \(a\ne 0\).</p>
 		<p lang="fi">Olkoon \(n\) positiivinen luonnollinen luku. Yhtälöä
-			\(a_nx^n+a_{n-1}x^{n-1}+ \ldots + a_1 + x a_0 = 0\)
-			, missä \(a\ne 0\), kutsutaan <em>\(n\):nnen asteen yhtälöksi</em>.</p>
+			\(a_nx^n+a_{n-1}x^{n-1}+ \ldots + a_1 x + a_0 = 0\)
+			, missä \(a_n\ne 0\), kutsutaan <em>\(n\):nnen asteen yhtälöksi</em>.</p>
 		<p lang="sv">Låt \(n\) vara ett positivt naturligt tal. Ekvationen
-			\(a_nx^n+a_{n-1}x^{n-1}+ \ldots + a_1 + x a_0 = 0\)
-			, där \(a\ne 0\), är en ekvation av <em>\(n\):te graden</em>.</p>
+			\(a_nx^n+a_{n-1}x^{n-1}+ \ldots + a_1 x + a_0 = 0\)
+			, där \(a_n\ne 0\), är en ekvation av <em>\(n\):te graden</em>.</p>
 		<p lang="en">Let \(n\) be a positive natural number. An equation of the form
-			\(a_nx^n+a_{n-1}x^{n-1}+ \ldots + a_1 + x a_0 = 0\)
-			, where \(a\ne 0\), is called an <em>\(n\)th-degree equation</em>.</p>
+			\(a_nx^n+a_{n-1}x^{n-1}+ \ldots + a_1 x + a_0 = 0\)
+			, where \(a_n\ne 0\), is called an <em>\(n\)th-degree equation</em>.</p>
 
 		<h3 lang="fi" id="toc-math-vrpa">Toisen asteen yhtälön ratkaiseminen</h3>
 		<h3 lang="sv" id="toc-math-vrpa">Lösning av andragradsekvationer</h3>
@@ -1049,9 +1049,9 @@
 				\[\cos2x=\cos^2x-\sin^2x\]
 				\[\tan2x=\frac{2\tan x}{1-\tan^2x}.\]
 			</li>
-			<li><span lang="fi">Kaikilla kulmilla \(x\) ja luonnollisilla luvuilla \(n\) pätee</span>
+			<li><span lang="fi">Kaikilla kulmilla \(x\) ja kokonaisluvuilla \(n\) pätee</span>
 				<span lang="sv">För alla vinklar \(x\) och hela tal \(n\) gäller</span>
-				<span lang="en">For all angles \(x\) and natural numbers \(n\), the following holds</span>
+				<span lang="en">For all angles \(x\) and integers \(n\), the following holds</span>
 				\[\sin x = - \sin (-x) = \cos \left( x - \frac{\pi}{2} \right) = \sin \left( \pi - x \right) = \sin \left( x + n2\pi \right)\]
 				\[\cos x = \cos (-x) = \sin \left( x + \frac{\pi}{2} \right) = - \cos \left( \pi - x \right) = \cos \left( x + n2\pi \right)\]
 				\[\tan x = - \tan (-x) = - \tan \left( \pi - x \right) = \tan \left( x + n\pi \right).\]
@@ -1909,7 +1909,7 @@
 			linearity property</p>
 		<ul>
 			<li>\(\int_{ }^{ }kf\left(x\right)\ \mathrm{d}x=k\int_{ }^{ }f\left(x\right)\ \mathrm{d}x,\)</li>
-			<li>\(\int_{ }^{ }f\left(x\right)+g\left(x\right)\ \mathrm{d}x=\int_{ }^{ }f\left(x\right)\ \mathrm{d}x\ +\int_{ }^{ }g\left(x\right)\ \mathrm{d}x,\)</li>
+			<li>\(\int_{ }^{ }\left(f\left(x\right)+g\left(x\right)\right)\ \mathrm{d}x=\int_{ }^{ }f\left(x\right)\ \mathrm{d}x\ +\int_{ }^{ }g\left(x\right)\ \mathrm{d}x,\)</li>
 		</ul>
 		<p lang="fi">osittaisintegrointi</p>
 		<p lang="sv">partiell integrering</p>
@@ -2012,7 +2012,7 @@
 			niin tällöin pätee likimääräisesti:</p>
 		<p lang="sv"><em>Simpsons regel</em> kan användas för att approximera en bestämd integral då integralfunktionen till den
 			funktion som ska integreras inte är känd, eller om man inte vill använda den. Om \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\), \(x_i=a+ih\) och \(n\) är ett jämnt tal, gäller det approximativt att:</p>
-		<p lang="en"><em>Simpson's rule</em> can be used to approximate a definite integral when the integral function of the integrand is unknown or not used. If \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\), \(x_i=a+ih\) and \(n\) is even, then
+		<p lang="en"><em>Simpson's rule</em> can be used to approximate a definite integral when the antiderivative of the integrand is unknown or not used. If \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\), \(x_i=a+ih\) and \(n\) is even, then
 			approximately:</p>
 		\[\int _{a}^{b}f(x)\mathrm{d}x\approx \frac {h}{3}\left(f(x_0)+4f(x_1)+2f(x_2)+4f(x_3)+\cdots+4f(x_{n-1})+f(x_n)\right).\]
 		<p lang="fi">Virhe: Jos \(a < t < b \), niin</p>
@@ -2102,7 +2102,7 @@
 						<span lang="fi">pistetodennäköisyys on</span>
 						<span lang="sv">punktsannolikheten är</span>
 						<span lang="en">the point probability is</span>
-						\(\left(p-1\right)^kp\),
+						\(\left(1-p\right)^kp\),
 					</li>
 					<li>\(\mu=\frac{1-p}{p}\),</li>
 					<li>\(\sigma=\frac{\sqrt{1-p}}{p}\),</li>
