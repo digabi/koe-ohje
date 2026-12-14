@@ -40,9 +40,9 @@
 			<td lang="fi">Kokonaisluvut</td>
 			<td lang="sv">Heltal</td>
 			<td lang="en">Integers</td>
-			<td lang="fi">Kokonaisluvuiksi kutsutaan lukuja 0, 1, -1, 2, -2, 3, -3 jne.</td>
-			<td lang="sv">Talen 0, 1, -1, 2, -2, 3, -3 osv. kallas heltal.</td>
-			<td lang="en">The numbers 0, 1, -1, 2, -2, 3, -3, etc. are called integers.</td>
+			<td lang="fi">Kokonaisluvuiksi kutsutaan lukuja 0, 1, −1, 2, −2, 3, −3 jne.</td>
+			<td lang="sv">Talen 0, 1, −1, 2, −2, 3, −3 osv. kallas heltal.</td>
+			<td lang="en">The numbers 0, 1, −1, 2, −2, 3, −3, etc. are called integers.</td>
 			<td>\[\mathbb{Z}\]</td>
 		</tr>
 		<tr>
@@ -52,7 +52,7 @@
 			<td lang="fi">Rationaaliluvuiksi kutsutaan lukuja, jotka voidaan kirjoittaa murtolukumuodossa
 				\[\frac{m}{n},\] missä \(m\) ja \(n\) ovat kokonaislukuja ja \( n \neq 0 \).</td>
 			<td lang="sv">Tal som kan skrivas i bråkformen \[\frac{m}{n},\] där \(m\) och \(n\) är heltal och \( n
-				\neq 0 \) kallas rationella tal.</td>
+				\neq 0 \), kallas rationella tal.</td>
 			<td lang="en">Numbers that can be written in the form \[\frac{m}{n},\] where \(m\) and \(n\) are integers
 				and \( n \neq 0 \), are called rational numbers.</td>
 			<td>\[\mathbb{Q}\]</td>
@@ -79,16 +79,16 @@
 		<li lang="en">Existence of the additive inverse: For every number \(a\), there exists a number \(b\) such that
 			\(a+b=0\). This number \(b\) is called the <em>additive inverse</em> and is denoted by \(b=-a\).</li>
 
-		<li lang="fi">Käänteisluvun olemassaolo: Luvulle \(a\neq 0\) on olemassa sellainen luku \(b\), että \(ab=1\).
+		<li lang="fi">Käänteisluvun olemassaolo: Jokaista lukua \(a\neq 0\) kohti on olemassa sellainen luku \(b\), että \(ab=1\).
 			Kutsutaan tätä lukua \(b\) <em>käänteisluvuksi</em> ja merkitään \(b=\frac{1}{a}\).</li>
-		<li lang="sv">Existens av multiplikativ invers: För talet \(a\neq 0\) existerar ett sådant tal \(b\), att
+		<li lang="sv">Existens av multiplikativ invers: För varje tal \(a\neq 0\) existerar ett sådant tal \(b\), att
 			\(ab=1\). Vi kallar detta tal \(b\) <em>multiplikativ invers</em> och betecknar det \(b=\frac{1}{a}\).</li>
 		<li lang="en">Existence of the multiplicative inverse: For every number \(a\neq 0\), there exists a number \(b\)
 			such that \(ab=1\). This number \(b\) is called the <em>multiplicative inverse</em> and is denoted by
 			\(b=\frac{1}{a}\).</li>
 
-		<li lang="fi">Osittelulaki: Kaikille luvuille \(a,b\) ja \(c\) pätee \(a(b+c)=ab+ac\).</li>
-		<li lang="sv">Distributiva lagen: För alla tal \(a,b\) och \(c\) gäller \(a(b+c)=ab+ac\).</li>
+		<li lang="fi">Osittelulaki: Kaikille luvuille \(a\), \(b\) ja \(c\) pätee \(a(b+c)=ab+ac\).</li>
+		<li lang="sv">Distributiva lagen: För alla tal \(a\), \(b\) och \(c\) gäller \(a(b+c)=ab+ac\).</li>
 		<li lang="en">Distributive law: For all numbers \(a\), \(b\) and \(c\), \(a(b+c)=ab+ac\).</li>
 	</ul>
 
@@ -119,12 +119,12 @@
 
 		\[a_n = a_1+(n-1)d.\]
 
-		<p lang="fi">Summa \(S_n = a_1 + \cdots + a_n\) on aritmeettinen, jos ja vain jos vastaava lukujono \((a_{n})\)
-			on aritmeettinen. Aritmeettinen summa lasketaan</p>
-		<p lang="sv">Summan \(S_n = a_1 + \cdots + a_n\) är aritmetisk om och endast om motsvarande talföljd \((a_{n})\) är
-			aritmetisk. Den aritmetiska summan beräknas med formeln</p>
-		<p lang="en">The sum \(S_n = a_1 + \cdots + a_n\) is arithmetic if and only if the corresponding sequence
-			\((a_{n})\) is arithmetic. The arithmetic sum is calculated using the formula</p>
+		<p lang="fi">Aritmeettisen jonon \((a_{n})\) ensimmäisen \(n\) jäsenen summaa \(S_n = a_1 + \cdots + a_n\) kutsutaan
+			aritmeettiseksi summaksi. Se lasketaan kaavalla</p>
+		<p lang="sv">Summan \(S_n = a_1 + \cdots + a_n\) av de \(n\) första elementen i den aritmetiska talföljden
+			\((a_{n})\) kallas aritmetisk summa. Den beräknas med formeln</p>
+		<p lang="en">The sum \(S_n = a_1 + \cdots + a_n\) of the first \(n\) terms of the arithmetic sequence
+			\((a_{n})\) is called an arithmetic sum. It is calculated using the formula</p>
 
 		\[a_1 + \cdots + a_n = n \frac{a_1+a_n}{2}.\]
 	</div>
@@ -151,15 +151,12 @@
 
 		\[a_n = a_1q^{n-1}.\]
 
-		<p lang="fi">Summa \(S_n = a_1 + \cdots + a_n\) on geometrinen, jos ja vain jos vastaava lukujono \((a_{n})\) on
-			geometrinen. Geometrinen summa lasketaan seuraavasti (luku \(n\) kertoo sen, kuinka monta yhteenlaskettavaa
-			summassa on):</p>
-		<p lang="sv">Summan \(S_n = a_1 + \cdots + a_n\) är geometrisk om och endast om motsvarande talföljd \((a_{n})\) är
-			geometrisk. Den geometriska summan beräknas på följande sätt (talet \(n\) står för antalet tal som ska
-			adderas):</p>
-		<p lang="en">The sum \(S_n = a_1 + \cdots + a_n\) is geometric if and only if the corresponding sequence
-			\((a_{n})\) is geometric. The geometric sum is calculated as follows (the number \(n\) indicates how many
-			terms are added in the sum):</p>
+		<p lang="fi">Geometrisen jonon \((a_{n})\) ensimmäisen \(n\) jäsenen summaa \(S_n = a_1 + \cdots + a_n\) kutsutaan
+			geometriseksi summaksi. Se lasketaan seuraavasti:</p>
+		<p lang="sv">Summan \(S_n = a_1 + \cdots + a_n\) av de \(n\) första elementen i den geometriska talföljden
+			\((a_{n})\) kallas geometrisk summa. Den beräknas på följande sätt:</p>
+		<p lang="en">The sum \(S_n = a_1 + \cdots + a_n\) of the first \(n\) terms of the geometric sequence
+			\((a_{n})\) is called a geometric sum. It is calculated as follows:</p>
 
 		<ul>
 			<li lang="fi">Jos suhdeluku \(q\) on ykkösestä poikkeava eli \(q \neq 1\), niin \(S_n = a_1 + a_1q + a_1q^2
@@ -258,7 +255,7 @@
 		<p lang="sv">Lösningarna till en andragradsekvation \(ax^2 + bx + c = 0\) fås med formeln</p>
 		<p lang="en">The solutions of the quadratic equation \(ax^2 + bx + c = 0\) are given by the formula</p>
 		\[x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}.\]
-		<p lang="fi">Ratkaisukaavassa neliöjuurimerkin alle tulevaa lukua \(b^2-4ac\), kutsutaan
+		<p lang="fi">Ratkaisukaavassa neliöjuurimerkin alle tulevaa lukua \(b^2-4ac\) kutsutaan
 			<em>diskriminantiksi</em> ja merkitään \(D\).</p>
 		<p lang="sv">Talet \(b^2-4ac\) i formeln kallas <em>diskriminant</em> och betecknas \(D\).</p>
 		<p lang="en">In the quadratic formula, the quantity \(b^2-4ac\) under the square root sign is called the
@@ -297,18 +294,24 @@
 			<li lang="fi">Lukujen \(a\) ja \(b\) välinen etäisyys lukusuoralla on \(|a -b|\).</li>
 			<li lang="sv">Avståndet mellan talen \(a\) och \(b\) på tallinjen är \(|a -b|\).</li>
 			<li lang="en">The distance between the numbers \(a\) and \(b\) on the number line is \(|a -b|\).</li>
-			<li lang="fi">Tulon itseisarvo on yhtä suuri kuin itseisarvojen tulo</li>
-			<li lang="sv">Produktens absolutbelopp är lika stort som produkten av absolutbeloppen</li>
-			<li lang="en">The absolute value of a product is equal to the product of the absolute values</li>
-			\[\left|ab\right| = \left|a\right|\left|b\right|.\]
-			<li lang="fi">Osamäärän itseisarvo on yhtä suuri kuin itseisarvojen osamäärä</li>
-			<li lang="sv">Kvotens absolutbelopp är lika stort som kvoten av absolutbeloppen</li>
-			<li lang="en">The absolute value of a quotient is equal to the quotient of the absolute values</li>
-			\[\left|\frac{a}{b}\right| = \frac{\left|a\right|}{\left|b\right|}\] 
-			<li lang="fi">Kolmioepäyhtälö</li>
-			<li lang="sv">Triangelolikheten</li>
-			<li lang="en">Triangle inequality</li> \[\left|\left|a\right|-\left|b\right|\right| \leq \left|a+b\right|
-			\leq \left|a\right|+\left|b\right|.\]
+			<li><span lang="fi">Tulon itseisarvo on yhtä suuri kuin itseisarvojen tulo</span>
+				<span lang="sv">Produktens absolutbelopp är lika stort som produkten av absolutbeloppen</span>
+				<span lang="en">The absolute value of a product is equal to the product of the absolute values</span>
+				\[\left|ab\right| = \left|a\right|\left|b\right|.\]
+			</li>
+			<li><span lang="fi">Osamäärän itseisarvo on yhtä suuri kuin itseisarvojen osamäärä</span>
+				<span lang="sv">Kvotens absolutbelopp är lika stort som kvoten av absolutbeloppen</span>
+				<span lang="en">The absolute value of a quotient is equal to the quotient of the absolute values</span>
+				\[\left|\frac{a}{b}\right| = \frac{\left|a\right|}{\left|b\right|},\]
+				<span lang="fi">missä \(b \neq 0\).</span><span lang="sv">där \(b \neq 0\).</span><span
+					lang="en">where \(b \neq 0\).</span>
+			</li>
+			<li><span lang="fi">Kolmioepäyhtälö</span>
+				<span lang="sv">Triangelolikheten</span>
+				<span lang="en">Triangle inequality</span>
+				\[\left|\left|a\right|-\left|b\right|\right| \leq \left|a+b\right|
+				\leq \left|a\right|+\left|b\right|.\]
+			</li>
 		</ol>
 	</div>
 	<div class="boxed">
@@ -423,7 +426,7 @@
 	</div>
 	<div class="boxed">
 		<h3 lang="fi" id="toc-math-xmoq">Logaritmi</h3>
-		<h3 lang="sv" id="toc-math-xmoq">Logaritmer</h3>
+		<h3 lang="sv" id="toc-math-xmoq">Logaritm</h3>
 		<h3 lang="en" id="toc-math-xmoq">Logarithm</h3>
 
 		<p lang="fi">Oletetaan, että kantaluku \(k\) on positiivinen ja \(k\ne1\). Positiivisen luvun \(a\)
@@ -436,14 +439,17 @@
 
 		<h4 lang="fi" id="toc-math-wwha">Logaritmin laskusääntöjä</h4>
 		<h4 lang="sv" id="toc-math-wwha">Räkneregler med logaritmer</h4>
-		<h4 lang="en" id="toc-math-wwha">Rules of logarithms</h4>
+		<h4 lang="en" id="toc-math-wwha">Rules for logarithms</h4>
 
 		<p lang="fi">Säännöissä 1–4 ja 8 oletetaan, että \(x, y > 0\). Kantaluvut \(a\) ja \(b\) ovat positiivisia ja
-			ykkösestä poikkeavia, ja sääntöjen 1–3 logaritmit ovat samankantaisia.</p>
+			ykkösestä poikkeavia, ja sääntöjen 1–3 logaritmit ovat samankantaisia.
+			Säännössä 3 \(r\) on reaaliluku.</p>
 		<p lang="sv">I reglerna 1–4 och 8 antas att \(x, y > 0\). Baserna \(a\) och \(b\) är positiva och skilda från
-			ett, och logaritmerna i reglerna 1–3 har samma bas.</p>
+			ett, och logaritmerna i reglerna 1–3 har samma bas. I regel 3
+			är \(r\) ett reellt tal.</p>
 		<p lang="en">In rules 1–4 and 8, it is assumed that \(x, y > 0\). The bases \(a\) and \(b\) are positive and not
-			equal to one, and the logarithms in rules 1–3 have the same base.</p>
+			equal to one, and the logarithms in rules 1–3 have the same base. In rule 3,
+			\(r\) is a real number.</p>
 		<ol>
 			<li>\(\log xy = \log x + \log y\)</li>
 			<li>\(\log \frac{x}{y} = \log x -\log y\)</li>
@@ -459,16 +465,17 @@
 		<h3 lang="fi" id="toc-math-ghpn">Algoritmeja yhtälöiden ratkaisuun</h3>
 		<h3 lang="sv" id="toc-math-ghpn">Algoritmer för lösning av ekvationer</h3>
 		<h3 lang="en" id="toc-math-ghpn">Algorithms for solving equations</h3>
-		<p lang="fi">Oletetaan, että \(f\) on derivoituva funktio, joka on määritelty välillä \([a, b]\) ja sen
+		<p lang="fi">Oletetaan, että \(f\) on derivoituva funktio, joka on määritelty välillä \([a, b]\) ja jonka
 			arvojoukko koostuu reaaliluvuista. <em>Newtonin menetelmällä</em> nollakohta löydetään seuraavasti.
-			Oletetaan, että tiedossa oleva likiarvo on \(x_n\). Siitä saadaan parempi likiarvo \(x_{n+1}\) seuraavan kaavan mukaisesti:</p>
+			Oletetaan, että tiedossa oleva likiarvo on \(x_n\) ja \(f'(x_n) \neq 0\). Seuraava likiarvo \(x_{n+1}\)
+			lasketaan kaavalla:</p>
 		<p lang="sv">Anta att \(f\) är en deriverbar funktion, som är definierad i intervallet \([a, b]\) och vars
 			värdemängd består av reella tal. Med <em>Newtons metod</em> hittar man ett nollställe på följande sätt.
-			Anta att man känner till en approximation \(x_n\). En bättre approximation \(x_{n+1}\) fås med följande
-			formel:</p>
+			Anta att man känner till en approximation \(x_n\) och att \(f'(x_n) \neq 0\). Nästa approximation
+			\(x_{n+1}\) beräknas med formeln:</p>
 		<p lang="en">Assume that \(f\) is a differentiable function defined on the interval \([a, b]\) and taking real
-			values. Using <em>Newton's method</em>, a root can be found as follows. Suppose that a known approximation
-			is \(x_n\). A better approximation \(x_{n+1}\) is obtained using the following formula:</p>
+			values. Using <em>Newton's method</em>, a zero of the function can be found as follows. Suppose that a known approximation is \(x_n\) and \(f'(x_n) \neq 0\). The next approximation
+			\(x_{n+1}\) is calculated using the formula:</p>
 		\[x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}.\]
 		<p lang="fi"><em>Sekanttimenetelmä</em> on määritelty rekursiokaavalla</p>
 		<p lang="sv"><em>Sekantmetoden</em> definieras med rekursionsformeln</p>
@@ -584,8 +591,7 @@
 			summa on yhtä suuri kuin hypotenuusan \(c\) neliö:</p>
 		<p lang="sv"><strong>Pythagoras sats:</strong> I en rätvinklig triangel är summan av kvadraterna på kateterna
 			\(a\) och \(b\) lika stor som kvadraten på hypotenusan \(c\):</p>
-		<p lang="en"><strong>Pythagorean theorem:</strong> In a right-angled triangle, the sum of the squares of the
-			legs \(a\) and \(b\) equals the square of the hypotenuse \(c\):</p>
+		<p lang="en"><strong>Pythagoras' theorem:</strong> In a right-angled triangle, the sum of the squares of the two shorter sides \(a\) and \(b\) equals the square of the hypotenuse \(c\):</p>
 		\[a^2+b^2=c^2\]
 
 		<p lang="fi">Suorakulmaisessa kolmiossa terävän kulman \(\alpha\) sini, kosini ja tangentti tarkoittavat kolmion
@@ -627,11 +633,11 @@
 
 		<p lang="fi"><strong>Sinilause:</strong> Alla olevan kuvan merkinnöillä</p>
 		<p lang="sv"><strong>Sinussatsen:</strong> Med beteckningarna i figuren nedan gäller</p>
-		<p lang="en"><strong>Law of sines:</strong> Using the notation in the figure below,</p>
+		<p lang="en"><strong>Sine rule:</strong> Using the notation in the figure below,</p>
 		\[\frac{a}{\sin \alpha} = \frac{b}{\sin \beta} = \frac{c}{\sin \gamma}\]
 		<img src="../common/images/math/sinilause.png" lang="fi" alt="Sinilause" />
 		<img src="../common/images/math/sinilause.png" lang="sv" alt="Sinussatsen" />
-		<img src="../common/images/math/sinilause.png" lang="en" alt="Law of sines" />
+		<img src="../common/images/math/sinilause.png" lang="en" alt="Sine rule" />
 	</div>
 	<div class="boxed">
 		<h3 lang="fi" id="toc-math-kgui">Pallo</h3>
@@ -650,7 +656,7 @@
 		\[V = \frac{4\pi r^3}{3}\]
 		\[A = 4\pi r^2\]
 
-		<p lang="fi"> Jos taso leikkaa pallon sisältä kappaleen, kutsutaan sitä <em>pallosegmentiksi</em>, ja erottaa
+		<p lang="fi"> Jos taso leikkaa pallosta kappaleen, kappaletta kutsutaan <em>pallosegmentiksi</em>. Samalla taso erottaa
 			pallon pinnasta <em>kalotin</em>. Pallosegmentin tilavuus \(V_S\) ja kalotin pinta-ala \(A_K\) riippuvat
 			pallosegmentin korkeudesta \(h\) ja pallon säteestä \(r\) seuraavasti:</p>
 		<p lang="sv"> Om ett plan avskiljer ett stycke i sfären (klotet) kallas detta ett <em>sfäriskt segment</em>
@@ -684,10 +690,10 @@
 		<img src="../common/images/math/ympyralierio-sarmio.png" lang="en" alt="Circular cylinder and prism" />
 
 		<p lang="fi"><em>Suora lieriö</em> tarkoittaa lieriötä, jonka vaippa on kohtisuorassa pohjaa vastaan.</p>
-		<p lang="sv">För en <em>rak cylinder</em> gäller, att dess mantelyta ligger vinkelrätt mot basytorna.</p>
+		<p lang="sv">För en <em>rät cylinder</em> gäller, att dess mantelyta ligger vinkelrätt mot basytorna.</p>
 		<p lang="en"><em>A right cylinder</em> is a cylinder with a lateral surface perpendicular to its base.</p>
 		<img src="../common/images/math/suora-lierio.png" lang="fi" alt="Suora lieriö" />
-		<img src="../common/images/math/suora-lierio.png" lang="sv" alt="Rak cylinder" />
+		<img src="../common/images/math/suora-lierio.png" lang="sv" alt="Rät cylinder" />
 		<img src="../common/images/math/suora-lierio.png" lang="en" alt="Right cylinder" />
 
 		<p lang="fi">Lieriön tilavuus \(V\) on lieriön pohjan pinta-alan \(A_p\) ja lieriön korkeuden \(h\) tulo:</p>
@@ -700,11 +706,11 @@
 		<img src="../common/images/math/lierion-tilavuus.png" lang="en" alt="Volume of a cylinder" />
 
 		<p lang="fi">Suoran lieriön vaipan pinta-ala \(A_v\) on pohjan piirin \(p\) ja lieriön korkeuden \(h\) tulo:</p>
-		<p lang="sv">Mantelytans area \(A_v\) för en rak cylinder är produkten av basens omkrets \(p\) och cylinderns
+		<p lang="sv">Mantelytans area \(A_v\) för en rät cylinder är produkten av basens omkrets \(p\) och cylinderns
 			höjd \(h\):</p>
-		<p lang="en">The lateral surface area \(A_v\) of a right cylinder is the product of the circumference \(p\) of
+		<p lang="en">The lateral surface area \(A_v\) of a right cylinder is the product of the perimeter \(p\) of
 			the base and the height \(h\) of the cylinder:</p>
-		\[A_v = ph,\]
+		\[A_v = ph.\]
 		<img src="../common/images/math/lierion-vaipan-pinta-ala.png" lang="fi" alt="Lieriön vaipan pinta-ala" />
 		<img src="../common/images/math/lierion-vaipan-pinta-ala.png" lang="sv" alt="Cylinderns mantelytans area" />
 		<img src="../common/images/math/lierion-vaipan-pinta-ala.png" lang="en"
@@ -725,12 +731,11 @@
 		<img src="../common/images/math/ympyrakartio-pyramidi.png" lang="sv" alt="Cirkulär kon och pyramid" />
 		<img src="../common/images/math/ympyrakartio-pyramidi.png" lang="en" alt="Circular cone and pyramid" />
 
-		<p lang="fi"><em>Suoran kartion</em> huipusta piirretty korkeusjanan toinen päätepiste on pohjan keskipisteessä.
+		<p lang="fi"><em>Suoran kartion</em> huipusta piirretyn korkeusjanan toinen päätepiste on pohjan keskipisteessä.
 		</p>
 		<p lang="sv">För en <em>rät kon</em> gäller att den andra ändpunkten för höjden som dras från konens spets ligger
 			i basytans medelpunkt.</p>
-		<p lang="en">From the apex of a <em>right cone</em>, the other endpoint of the altitude lies at the centre of
-			the base.</p>
+		<p lang="en">In a <em>right cone</em>, the altitude drawn from the apex meets the base at its centre.</p>
 		<img src="../common/images/math/suora-kartio.png" lang="fi" alt="Suora kartio" />
 		<img src="../common/images/math/suora-kartio.png" lang="sv" alt="Rät kon" />
 		<img src="../common/images/math/suora-kartio.png" lang="en" alt="Right cone" />
@@ -763,16 +768,16 @@
 			tasolla.</p>
 		<p lang="sv">En <em>stympad kon</em> bildas av en kon, vars topp har skurits bort med ett plan som är parallellt
 			med basytan.</p>
-		<p lang="en"><em>A truncated cone</em> is formed from a cone whose apex has been cut off by a plane parallel to
+		<p lang="en">A <em>frustum</em> is formed from a cone whose apex has been cut off by a plane parallel to
 			the base.</p>
 
 		<p lang="fi">Katkaistun kartion tilavuus \(V\) on alla olevan kuvan merkinnöin:</p>
 		<p lang="sv">Volymen \(V\) av en stympad kon är med beteckningarna i figuren nedan:</p>
-		<p lang="en">The volume \(V\) of a truncated cone, using the notation in the figure below, is:</p>
+		<p lang="en">The volume \(V\) of a frustum, using the notation in the figure below, is:</p>
 		\[V = \frac{h}{3}\left(A_1+A_2+ \sqrt{A_1A_2}\right)\]
 		<img src="../common/images/math/katkaistu-kartio.png" lang="fi" alt="Katkaistu kartio" />
 		<img src="../common/images/math/katkaistu-kartio.png" lang="sv" alt="Stympad kon" />
-		<img src="../common/images/math/katkaistu-kartio.png" lang="en" alt="Truncated cone" />
+		<img src="../common/images/math/katkaistu-kartio.png" lang="en" alt="Frustum of a cone" />
 	</div>
 </div>
 
@@ -850,15 +855,15 @@
 
 		<p lang="fi">Kulman \(\alpha\) sini on kulman \(\alpha\) kehäpisteen \(y\)-koordinaatti: </p>
 		<p lang="sv">Sinus för vinkeln \(\alpha\) är \(y\)-koordinaten för periferipunkten till vinkeln \(\alpha\):</p>
-		<p lang="en">The sine of the angle \(\alpha\) is the \(y\)-coordinate of the point on the unit circle
-			corresponding to the angle \(\alpha\): </p>
+		<p lang="en">The sine of the angle \(\alpha\) is the \(y\)-coordinate of the terminal point of the angle
+			\(\alpha\): </p>
 		<img src="../common/images/math/suunnattu-sin.png" lang="fi" alt="Suunnatun kulman sini" />
 		<img src="../common/images/math/suunnattu-sin.png" lang="sv" alt="Den riktade vinkelns sinus" />
 		<img src="../common/images/math/suunnattu-sin.png" lang="en" alt="The sine of a directed angle" />
 
-		<p lang="fi">Kulman sinin arvo on aina lukujen -1 ja 1 välissä, ts. kaikilla kulmilla \(\alpha\) pätee</p>
-		<p lang="sv">Värdet av sinus för vinkeln är mellan -1 och 1, dvs. för alla vinklar \(\alpha\) gäller</p>
-		<p lang="en">The value of the sine of an angle is always between -1 and 1; that is, for every angle \(\alpha\)
+		<p lang="fi">Kulman sinin arvo on aina lukujen −1 ja 1 välissä, ts. kaikilla kulmilla \(\alpha\) pätee</p>
+		<p lang="sv">Värdet av sinus för en vinkel är alltid mellan −1 och 1, dvs. för alla vinklar \(\alpha\) gäller</p>
+		<p lang="en">The value of the sine of an angle is always between −1 and 1; that is, for every angle \(\alpha\)
 		</p>
 		\[-1 \le\sin\alpha\le 1.\]
 
@@ -868,9 +873,9 @@
 		<p lang="sv">Sinus för vinkeln är positiv, om vinkelns periferipunkt ligger i koordinatsystemets I eller II
 			kvadrant, och negativ, om periferipunkten ligger i III eller IV kvadrant. Om periferipunkten ligger på
 			\(x\)-axeln, är sinus för vinkeln noll.</p>
-		<p lang="en">The sine of an angle is positive if the point on the unit circle corresponding to the angle lies in
+		<p lang="en">The sine of an angle is positive if the terminal point of the angle lies in
 			the first or second quadrant of the coordinate plane, and negative if it lies in the third or fourth quadrant.
-			If the point lies on the \(x\)-axis, the sine of the angle is zero.</p>
+			If the terminal point lies on the \(x\)-axis, the sine of the angle is zero.</p>
 		<img src="../common/images/math/sin-etumerkki.png" lang="fi" alt="Sinin etumerkki" />
 		<img src="../common/images/math/sin-etumerkki.png" lang="sv" alt="Sinusfunktionens tecken" />
 		<img src="../common/images/math/sin-etumerkki.png" lang="en" alt="The sign of the sine" />
@@ -878,15 +883,15 @@
 		<p lang="fi">Kulman \(\alpha\) kosini on kulman \(\alpha\) kehäpisteen \(x\)-koordinaatti: </p>
 		<p lang="sv">Cosinus för vinkeln \(\alpha\) är \(x\)-koordinaten för periferipunkten till vinkeln \(\alpha\):
 		</p>
-		<p lang="en">The cosine of the angle \(\alpha\) is the \(x\)-coordinate of the point on the unit circle
-			corresponding to the angle \(\alpha\): </p>
+		<p lang="en">The cosine of the angle \(\alpha\) is the \(x\)-coordinate of the terminal point of the angle
+			\(\alpha\): </p>
 		<img src="../common/images/math/suunnattu-kos.png" lang="fi" alt="Suunnatun kulman kosini" />
 		<img src="../common/images/math/suunnattu-kos.png" lang="sv" alt="Den riktade vinkelns cosinus" />
 		<img src="../common/images/math/suunnattu-kos.png" lang="en" alt="The cosine of a directed angle" />
 
-		<p lang="fi">Kulman kosinin arvo on aina lukujen -1 ja 1 välissä, ts. kaikilla kulmilla \(\alpha\) pätee</p>
-		<p lang="sv">Värdet av cosinus för vinkeln är mellan -1 och 1, dvs. för alla vinklar \(\alpha\) gäller</p>
-		<p lang="en">The value of the cosine of an angle is always between -1 and 1; that is, for every angle \(\alpha\)
+		<p lang="fi">Kulman kosinin arvo on aina lukujen −1 ja 1 välissä, ts. kaikilla kulmilla \(\alpha\) pätee</p>
+		<p lang="sv">Värdet av cosinus för en vinkel är alltid mellan −1 och 1, dvs. för alla vinklar \(\alpha\) gäller</p>
+		<p lang="en">The value of the cosine of an angle is always between −1 and 1; that is, for every angle \(\alpha\)
 		</p>
 		\[ -1\le\cos\alpha\le 1.\]
 
@@ -896,29 +901,29 @@
 		<p lang="sv">Cosinus för vinkeln är positiv, om vinkelns periferipunkt ligger i koordinatsystemets I eller IV
 			kvadrant, och negativ, om periferipunkten ligger i II eller III kvadrant. Om periferipunkten ligger på
 			\(y\)-axeln, är cosinus för vinkeln noll.</p>
-		<p lang="en">The cosine of an angle is positive if the point on the unit circle corresponding to the angle lies
+		<p lang="en">The cosine of an angle is positive if the terminal point of the angle lies
 			in the first or fourth quadrant of the coordinate plane, and negative if it lies in the second or third quadrant.
-			If the point lies on the \(y\)-axis, the cosine of the angle is zero.</p>
+			If the terminal point lies on the \(y\)-axis, the cosine of the angle is zero.</p>
 		<img src="../common/images/math/kos-etumerkki.png" lang="fi" alt="Kosinin etumerkki" />
 		<img src="../common/images/math/kos-etumerkki.png" lang="sv" alt="Cosinusfunktionens tecken" />
 		<img src="../common/images/math/kos-etumerkki.png" lang="en" alt="The sign of the cosine" />
 
-		<p lang="fi">Oletetaan, että kulman \(\alpha\) kehäpiste ei ole \(y\)-akselilla eli \(\alpha \neq 90^° + n \cdot
-			180^°\) kaikilla kokonaisluvuilla \(n\). Kulman \(\alpha\) tangentti on kulman \(\alpha\) tangenttipisteen
+		<p lang="fi">Oletetaan, että kulman \(\alpha\) kehäpiste ei ole \(y\)-akselilla eli \(\alpha \neq 90° + n \cdot
+			180°\) kaikilla kokonaisluvuilla \(n\). Kulman \(\alpha\) tangentti on kulman \(\alpha\) tangenttipisteen
 			\(y\)-koordinaatti.</p>
-		<p lang="sv">Anta att periferipunkten för vinkeln \(\alpha\) inte ligger på \(y\)-axeln, dvs. \(\alpha \neq 90^°
-			+ n \cdot 180^°\) för alla hela tal \(n\). Tangens för vinkeln \(\alpha\) är \(y\)-koordinaten för
+		<p lang="sv">Anta att periferipunkten för vinkeln \(\alpha\) inte ligger på \(y\)-axeln, dvs. \(\alpha \neq 90°
+			+ n \cdot 180°\) för alla heltal \(n\). Tangens för vinkeln \(\alpha\) är \(y\)-koordinaten för
 			tangentpunkten till vinkeln \(\alpha\).</p>
-		<p lang="en">Assume that the point on the unit circle corresponding to the angle \(\alpha\) is not on the
-			\(y\)-axis, that is, \(\alpha \neq 90^° + n \cdot 180^°\) for any integer \(n\). The tangent of the angle
+		<p lang="en">Assume that the terminal point of the angle \(\alpha\) is not on the
+			\(y\)-axis, that is, \(\alpha \neq 90° + n \cdot 180°\) for any integer \(n\). The tangent of the angle
 			\(\alpha\) is the \(y\)-coordinate of the tangent point corresponding to the angle \(\alpha\).</p>
 
 		<p lang="fi">Piirretään yksikköympyrälle tangentti pisteeseen (1,0). Tämän tangenttisuoran ja suunnatun kulman
-			\(\alpha\) kyljen mukaisesti kulkevan suoran leikkauspiste on kulman \(\alpha\) tangenttipiste. </p>
+			\(\alpha\) toisen kyljen mukaisesti kulkevan suoran leikkauspiste on kulman \(\alpha\) tangenttipiste. </p>
 		<p lang="sv">Vi ritar en tangent till enhetscirkeln i punkten (1,0). Skärningspunkten mellan tangenten och det andra vinkelbenet
 			till vinkeln \(\alpha\) eller dess förlängning är tangentpunkten till vinkeln \(\alpha\).</p>
 		<p lang="en">A tangent line is drawn to the unit circle at the point (1,0). The point where this tangent line
-			intersects the line passing through a side of the directed angle \(\alpha\) is the tangent point
+			intersects the line containing the other side of the directed angle \(\alpha\) is the tangent point
 			corresponding to the angle \(\alpha\). </p>
 		<img src="../common/images/math/suunnattu-tan.png" lang="fi" alt="Suunnatun kulman tangentti" />
 		<img src="../common/images/math/suunnattu-tan.png" lang="sv" alt="Den riktade vinkelns tangens" />
@@ -932,10 +937,10 @@
 			vinkelns periferipunkt ligger i koordinatsystemets I eller III kvadrant, och negativ, om periferipunkten
 			ligger i II eller IV kvadrant. Om periferipunkten ligger på \(x\)-axeln, är tangens för vinkeln noll. Om
 			periferipunkten ligger på \(y\)-axeln, är tangens för vinkeln inte definierad.</p>
-		<p lang="en">The tangent of an angle can be any real number. The tangent of an angle is positive if the point on
-			the unit circle corresponding to the angle lies in the first or third quadrant of the coordinate plane, and
-			negative if it lies in the second or fourth quadrant. If the point lies on the \(x\)-axis, the tangent of the
-			angle is zero. If the point lies on the \(y\)-axis, the tangent of the angle is not defined.</p>
+		<p lang="en">The tangent of an angle can be any real number. The tangent of an angle is positive if the terminal point of
+			the angle lies in the first or third quadrant of the coordinate plane, and
+			negative if it lies in the second or fourth quadrant. If the terminal point lies on the \(x\)-axis, the tangent of the
+			angle is zero. If the terminal point lies on the \(y\)-axis, the tangent of the angle is not defined.</p>
 		<img src="../common/images/math/tan-etumerkki.png" lang="fi" alt="Tangentin etumerkki" />
 		<img src="../common/images/math/tan-etumerkki.png" lang="sv" alt="Tangensfunktionens tecken" />
 		<img src="../common/images/math/tan-etumerkki.png" lang="en" alt="The sign of the tangent" />
@@ -956,7 +961,7 @@
 		\[x\neq \frac{\pi}{2}+n\pi,\]
 
 		<p lang="fi">missä \(n\) on kokonaisluku. Tangenttifunktion arvojoukko on koko lukusuora \(\mathbb{R}\).</p>
-		<p lang="sv">där \(n\) är ett helt tal. Värdemängden för tangensfunktionen är \(\mathbb{R}\).</p>
+		<p lang="sv">där \(n\) är ett heltal. Värdemängden för tangensfunktionen är \(\mathbb{R}\).</p>
 		<p lang="en">where \(n\) is an integer. The range of the tangent function is \(\mathbb{R}\).</p>
 
 
@@ -1026,7 +1031,7 @@
 				\[\tan2x=\frac{2\tan x}{1-\tan^2x}.\]
 			</li>
 			<li><span lang="fi">Kaikilla kulmilla \(x\) ja kokonaisluvuilla \(n\) pätee</span>
-				<span lang="sv">För alla vinklar \(x\) och hela tal \(n\) gäller</span><span lang="en">For all angles \(x\) and integers \(n\), the following holds</span>
+				<span lang="sv">För alla vinklar \(x\) och heltal \(n\) gäller</span><span lang="en">For all angles \(x\) and integers \(n\), the following holds</span>
 				\[\sin x = - \sin (-x) = \cos \left( x - \frac{\pi}{2} \right) = \sin \left( \pi - x \right) = \sin
 				\left( x + n2\pi \right)\]
 				\[\cos x = \cos (-x) = \sin \left( x + \frac{\pi}{2} \right) = - \cos \left( \pi - x \right) = \cos
@@ -1177,8 +1182,8 @@
 					<td>\[\frac{5\pi}{8}\]</td>
 					<td>\[\frac{1}{2}\sqrt{2+\sqrt{2}}\]</td>
 					<td>\[-\frac{1}{2}\sqrt{2-\sqrt{2}}\]</td>
-					<td>\[-\sqrt{3+2\sqrt{2}}\]</td>
-					<td>\[-\sqrt{3-2\sqrt{2}}\]</td>
+					<td>\[-(\sqrt{2}+1)\]</td>
+					<td>\[1-\sqrt{2}\]</td>
 				</tr>
 				<tr>
 					<td>\[120\]</td>
@@ -1426,15 +1431,18 @@
 		<h3 lang="sv" id="toc-math-gbxh">Parallella vektorer</h3>
 		<h3 lang="en" id="toc-math-gbxh">Parallel vectors</h3>
 
-		<p lang="fi">Vektorit \(\overline{\mathrm{v}}\) ja \(\overline{\mathrm{w}}\) ovat yhdensuuntaiset eli
+		<p lang="fi">Olkoot \(\overline{\mathrm{v}}\) ja \(\overline{\mathrm{w}}\) nollasta poikkeavia vektoreita. Vektorit \(\overline{\mathrm{v}}\) ja
+			\(\overline{\mathrm{w}}\) ovat yhdensuuntaiset eli
 			\(\overline{\mathrm{v}} \parallel \overline{\mathrm{w}}\), jos ja vain jos \(\overline{\mathrm{v}}= r
 			\overline{\mathrm{w}}\) jollakin reaaliluvulla \(r \neq 0\).</p>
-		<p lang="sv">Vektorerna \(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\) är parallella, dvs.
+		<p lang="sv">Låt \(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\) vara vektorer som inte är nollvektorn. Vektorerna \(\overline{\mathrm{v}}\)
+			och \(\overline{\mathrm{w}}\) är parallella, dvs.
 			\(\overline{\mathrm{v}} \parallel \overline{\mathrm{w}}\), om och endast om \(\overline{\mathrm{v}}= r
 			\overline{\mathrm{w}}\) för något reellt tal \(r \neq 0\).</p>
-		<p lang="en">The vectors \(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) are parallel, that is,
+		<p lang="en">Let \(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) be non-zero vectors. The vectors \(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) are
+			parallel, that is,
 			\(\overline{\mathrm{v}} \parallel \overline{\mathrm{w}}\), if and only if \(\overline{\mathrm{v}} =
-			r\overline{\mathrm{w}}\) for some non-zero real number \(r\).</p>
+			r\overline{\mathrm{w}}\) for some real number \(r \neq 0\).</p>
 	</div>
 	<div class="boxed">
 		<h3 lang="fi" id="toc-math-mqsp">Vektoreiden pituus</h3>
@@ -1490,7 +1498,7 @@
 			kumpikaan ei ole nollavektori. Oletetaan lisäksi, että vektorit \(\overline{\mathrm{v}}\) ja
 			\(\overline{\mathrm{w}}\) eivät ole yhdensuuntaiset.
 			Jos vektori \(\overline{\mathrm{a}}\) voidaan kirjoittaa muodossa
-			\[ \overline{\mathrm{a}} = s\overline{\mathrm{v}} + t\overline{\mathrm{w}} \]
+			\[ \overline{\mathrm{a}} = s\overline{\mathrm{v}} + t\overline{\mathrm{w}}, \]
 			missä \(s\) ja \(t\) ovat reaalilukuja, niin sanotaan, että \(s\overline{\mathrm{v}}\) ja
 			\(t\overline{\mathrm{w}}\) ovat vektorin \(\overline{\mathrm{a}}\) vektoreiden \(\overline{\mathrm{v}}\) ja
 			\(\overline{\mathrm{w}}\) suuntaiset <em>komponentit</em>.</p>
@@ -1499,16 +1507,16 @@
 			nollvektorn. Anta dessutom att vektorerna \(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\) inte är
 			parallella.
 			Om vektorn \(\overline{\mathrm{a}}\) kan uttryckas i formen
-			\[ \overline{\mathrm{a}} = s\overline{\mathrm{v}} + t\overline{\mathrm{w}} \]
+			\[ \overline{\mathrm{a}} = s\overline{\mathrm{v}} + t\overline{\mathrm{w}}, \]
 			där \(s\) och \(t\) är reella tal, så säger vi att \(s\overline{\mathrm{v}}\) och \(t\overline{\mathrm{w}}\)
-			är komponenter för vektorn \(\overline{\mathrm{a}}\), och att de är parallella med vektorerna
+			är <em>komponenter</em> för vektorn \(\overline{\mathrm{a}}\), och att de är parallella med vektorerna
 			\(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\).</p>
 
 		<p lang="en">Assume that \(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) are two vectors, neither of
 			which is the zero vector. Assume further that the vectors \(\overline{\mathrm{v}}\) and
 			\(\overline{\mathrm{w}}\) are not parallel. If the vector \(\overline{\mathrm{a}}\) can be written in the
 			form
-			\[ \overline{\mathrm{a}} = s\overline{\mathrm{v}} + t\overline{\mathrm{w}} \]
+			\[ \overline{\mathrm{a}} = s\overline{\mathrm{v}} + t\overline{\mathrm{w}}, \]
 			where \(s\) and \(t\) are real numbers, then \(s\overline{\mathrm{v}}\) and \(t\overline{\mathrm{w}}\) are
 			called the <em>components</em> of the vector \(\overline{\mathrm{a}}\) in the directions of the vectors
 			\(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\).</p>
@@ -1545,7 +1553,7 @@
 		<p lang="fi">Olkoot \(\overline{\mathrm{a}}\), \(\overline{\mathrm{b}}\) ja \(\overline{\mathrm{c}}\) vektoreita
 			ja \(t\) reaaliluku. Pistetulolla on seuraavat ominaisuudet:</p>
 		<p lang="sv">Låt \(\overline{\mathrm{a}}\), \(\overline{\mathrm{b}}\) och \(\overline{\mathrm{c}}\) vara
-			vektorer och \(t\) ett reellt tal. Skalära produkten har följande egenskaper:</p>
+			vektorer och \(t\) ett reellt tal. Den skalära produkten har följande egenskaper:</p>
 		<p lang="en">Let \(\overline{\mathrm{a}}\), \(\overline{\mathrm{b}}\) and \(\overline{\mathrm{c}}\) be vectors
 			and \(t\) a real number. The dot product has the following properties:</p>
 		<ol>
@@ -1564,14 +1572,14 @@
 		</ol>
 
 		<p lang="fi">Vektorin pistetulo itsensä kanssa on yhtä suuri kuin vektorin pituuden neliö. Toisin sanottuna</p>
-		<p lang="sv">Skalära produkten av en vektor med sig själv är lika stor som kvadraten på vektorns längd. Med
+		<p lang="sv">Den skalära produkten av en vektor med sig själv är lika stor som kvadraten på vektorns längd. Med
 			andra ord</p>
 		<p lang="en">The dot product of a vector with itself is equal to the square of the vector's length. In
 			other words,</p>
 		\[\overline{\mathrm{v}} \cdot \overline{\mathrm{v}} = \left|\overline{\mathrm{v}}\right|^2.\]
 
 		<p lang="fi">Vektoreiden \(\overline{\mathrm{v}}\) ja \(\overline{\mathrm{w}}\) pistetulolle pätee</p>
-		<p lang="sv">För skalära produkten av vektorerna \(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\) gäller
+		<p lang="sv">För den skalära produkten av vektorerna \(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\) gäller
 		</p>
 		<p lang="en">For the dot product of the vectors \(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) the
 			following holds:</p>
@@ -1579,15 +1587,15 @@
 		\left|\overline{\mathrm{v}}\right|\left|\overline{\mathrm{w}}\right|\cos \left(\overline{\mathrm{v}},
 		\overline{\mathrm{w}}\right).\]
 
-		<p lang="fi">Oletetaan, että \(\overline{\mathrm{v}} \neq 0\) ja \(\overline{\mathrm{w}} \neq 0\). Vektorit
+		<p lang="fi">Oletetaan, että \(\overline{\mathrm{v}} \neq \overline{0}\) ja \(\overline{\mathrm{w}} \neq \overline{0}\). Vektorit
 			\(\overline{\mathrm{v}}\) ja \(\overline{\mathrm{w}}\) ovat toisiaan vastaan kohtisuorassa, jos ja vain jos
-			\(\overline{\mathrm{v}} \cdot \overline{\mathrm{w}}=0\)</p>
-		<p lang="sv">Anta att \(\overline{\mathrm{v}} \neq 0\) och \(\overline{\mathrm{w}} \neq 0\). Vektorerna
+			\(\overline{\mathrm{v}} \cdot \overline{\mathrm{w}}=0\).</p>
+		<p lang="sv">Anta att \(\overline{\mathrm{v}} \neq \overline{0}\) och \(\overline{\mathrm{w}} \neq \overline{0}\). Vektorerna
 			\(\overline{\mathrm{v}}\) och \(\overline{\mathrm{w}}\) är vinkelräta mot varandra, om och endast om
-			\(\overline{\mathrm{v}} \cdot \overline{\mathrm{w}}=0\)</p>
-		<p lang="en">Assume that \(\overline{\mathrm{v}} \neq 0\) and \(\overline{\mathrm{w}} \neq 0\). The vectors
+			\(\overline{\mathrm{v}} \cdot \overline{\mathrm{w}}=0\).</p>
+		<p lang="en">Assume that \(\overline{\mathrm{v}} \neq \overline{0}\) and \(\overline{\mathrm{w}} \neq \overline{0}\). The vectors
 			\(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\) are perpendicular to each other if and only if
-			\(\overline{\mathrm{v}} \cdot \overline{\mathrm{w}}=0\)</p>
+			\(\overline{\mathrm{v}} \cdot \overline{\mathrm{w}}=0\).</p>
 	</div>
 
 	<div class="boxed">
@@ -1635,10 +1643,9 @@
 
 		<p lang="fi">Oletetaan, että piste \(A\) on tasossa \(T\), jonka suuntavektorit ovat \(\overline{\mathrm{v}}\)
 			ja \(\overline{\mathrm{w}}\). Oletetaan lisäksi, että \(\overline{\mathrm{v}} \nparallel
-			\overline{\mathrm{w}}\) . Yhtälö</p>
+			\overline{\mathrm{w}}\). Yhtälö</p>
 		<p lang="sv">Anta att punkten \(A\) ligger i planet \(T\), vars riktningsvektorer är \(\overline{\mathrm{v}}\)
-			och \(\overline{\mathrm{w}}\). Anta dessutom att \(\overline{\mathrm{v}} \nparallel \overline{\mathrm{w}}\)
-			. Ekvationen</p>
+			och \(\overline{\mathrm{w}}\). Anta dessutom att \(\overline{\mathrm{v}} \nparallel \overline{\mathrm{w}}\). Ekvationen</p>
 		<p lang="en">Assume that the point \(A\) lies in the plane \(T\), whose direction vectors are
 			\(\overline{\mathrm{v}}\) and \(\overline{\mathrm{w}}\). Assume furthermore that \(\overline{\mathrm{v}}
 			\nparallel \overline{\mathrm{w}}\). The equation</p>
@@ -1708,7 +1715,7 @@
 				<span lang="sv">Anta att funktionerna \(f\) och \(g\) är deriverbara. Derivatafunktionen till summan
 					\(f+g\) är</span><span lang="en">Assume that the functions \(f\) and \(g\) are differentiable. The
 					derivative function of the sum \(f+g\) is</span>
-				\[\mathrm{D} (f + g) = (f + g)'(x) = f'(x) + g'(x).\]
+				\[\mathrm{D} \left(f(x) + g(x)\right) = (f + g)'(x) = f'(x) + g'(x).\]
 			</li>
 			<li><span lang="fi">Oletetaan, että funktio \(f\) on derivoituva. Vakiolla kerrotun funktion \(kf\)
 					derivaattafunktio on</span>
@@ -1722,26 +1729,32 @@
 				<span lang="sv">Anta att funktionerna \(f\) och \(g\) är deriverbara. Derivatafunktionen till
 					produktfunktionen \(fg\) är</span><span lang="en">Assume that the functions \(f\) and \(g\) are
 					differentiable. The derivative function of the product \(fg\) is</span>
-				\[\mathrm{D} fg = (fg)'(x) = f'(x)g(x) + f(x)g'(x).\]
+				\[\mathrm{D} \left(f(x)g(x)\right) = (fg)'(x) = f'(x)g(x) + f(x)g'(x).\]
 			</li>
 			<li><span lang="fi">Oletetaan, että funktiot \(f\) ja \(g\) ovat derivoituvia. Niiden osamäärän
 					\(\frac{f}{g}\) derivaattafunktio on</span>
 				<span lang="sv">Anta att funktionerna \(f\) och \(g\) är deriverbara. Derivatafunktionen till
 					kvotfunktionen \(\frac{f}{g}\) är</span><span lang="en">Assume that the functions \(f\) and \(g\)
 					are differentiable. The derivative function of their quotient \(\frac{f}{g}\) is</span>
-				\[\mathrm{D} \frac{f(x)}{g(x)} = \frac{f'(x)g(x)- f(x)g'(x)}{(g(x))^2}.\]
+				\[\mathrm{D} \frac{f(x)}{g(x)} = \frac{f'(x)g(x)- f(x)g'(x)}{(g(x))^2},\]
+				<span lang="fi">missä \(g(x) \neq 0\).</span>
+				<span lang="sv">där \(g(x) \neq 0\).</span>
+				<span lang="en">where \(g(x) \neq 0\).</span>
 			</li>
 			<li><span lang="fi">Olkoon \(n\) kokonaisluku. Jos \(f\) on derivoituva funktio, niin</span>
 				<span lang="sv">Anta att \(n\) är ett heltal. Om funktionen \(f\) är deriverbar, så är</span><span
 					lang="en">Let \(n\) be an integer. If \(f\) is a differentiable function, then</span>
-				\[\mathrm{D} (f(x))^n = n(f(x))^{n-1}f'(x).\]
+				\[\mathrm{D} (f(x))^n = n(f(x))^{n-1}f'(x),\]
+				<span lang="fi">missä \(f(x) \neq 0\), jos \(n \leq 0\).</span>
+				<span lang="sv">där \(f(x) \neq 0\) om \(n \leq 0\).</span>
+				<span lang="en">where \(f(x) \neq 0\) if \(n \leq 0\).</span>
 			</li>
 			<li><span lang="fi">Oletetaan, että funktiot \(f\) ja \(g\) ovat derivoituvia. Yhdistetyn funktion \(g \circ
 					f\) derivaatta on</span>
 				<span lang="sv">Anta att funktionerna \(f\) och \(g\) är deriverbara. Derivatafunktionen till den
 					sammansatta funktionen \(g \circ f\) är</span><span lang="en">Assume that the functions \(f\) and
 					\(g\) are differentiable. The derivative of the composite function \(g \circ f\) is</span>
-				\[\mathrm{D} \left( g \circ f \right) = \mathrm{D} g(f(x)) = g'(f(x))f'(x).\]
+				\[\mathrm{D}\, g(f(x)) = (g \circ f)'(x) = g'(f(x))f'(x).\]
 			</li>
 			<li><span lang="fi">Sini- ja kosinifunktiot ovat kaikkialla derivoituvia. Niiden derivaattafunktiot
 					ovat</span>
@@ -1811,16 +1824,16 @@
 			pisteissä pätee</p>
 		<p lang="sv">Funktionen \(F\) är integralfunktion till funktionen \(f\) i något intervall, om det för alla
 			punkter i intervallet gäller att</p>
-		<p lang="en">A function \(F\) is an antiderivative of the function \(f\) on an interval if, at every point of
+		<p lang="en">A function \(F\) is an integral function of the function \(f\) on an interval if, at every point of
 			the interval,</p>
 		\[F'(x) = f(x)\]
 
 		<p lang="fi">Kaikki funktion \(f\) integraalifunktiot ovat muotoa \(F(x) + C\), missä \(C\) on jokin
-			reaalilukuihin kuuluva integroimisvakio. Integrointia, eli integraalifunktion määrittämistä merkitään</p>
-		<p lang="sv">Alla integralfunktioner till funktionen \(f\) är av formen \(F(x) + C\), där \(C\) är en reell integrationskonstant. Integrering, dvs. bestämning av integralfunktionen betecknas
+			reaalilukuihin kuuluva integroimisvakio. Integrointia eli integraalifunktion määrittämistä merkitään</p>
+		<p lang="sv">Alla integralfunktioner till funktionen \(f\) är av formen \(F(x) + C\), där \(C\) är en reell integrationskonstant. Integrering, dvs. bestämning av integralfunktionen, betecknas
 			med</p>
-		<p lang="en">All antiderivatives of the function \(f\) are of the form \(F(x) + C\), where \(C\) is a
-			real-valued constant of integration. Integration, that is, finding an antiderivative, is denoted by</p>
+		<p lang="en">All integral functions of the function \(f\) are of the form \(F(x) + C\), where \(C\) is a
+			real-valued constant of integration. Integration, that is, finding an integral function, is denoted by</p>
 		\[\int_{ }^{ }f\left(x\right) \ \mathrm{d}x= F\left(x\right) + C,\]
 		<p lang="fi">missä \(\mathrm{d}x\) merkitsee integrointia \(x\):n suhteen.</p>
 		<p lang="sv">där \(\mathrm{d}x\) betecknar integrering med avseende på \(x\).</p>
@@ -1833,7 +1846,7 @@
 		<p lang="fi">Oletetaan, että funktioilla \(f\) ja \(g\) on integraalifunktiot. Tällöin integroinnille pätee
 			lineaarisuus</p>
 		<p lang="sv">Anta att funktionerna \(f\) och \(g\) har integralfunktioner. Vid integrering gäller linjäritet</p>
-		<p lang="en">Assume that the functions \(f\) and \(g\) have antiderivatives. Then integration satisfies the
+		<p lang="en">Assume that the functions \(f\) and \(g\) have integral functions. Then integration satisfies the
 			linearity property</p>
 		<ul>
 			<li>\(\int_{ }^{ }kf\left(x\right)\ \mathrm{d}x=k\int_{ }^{ }f\left(x\right)\ \mathrm{d}x,\)</li>
@@ -1859,11 +1872,10 @@
 		<h3 lang="en" id="toc-math-ktrv">Integration of certain functions</h3>
 
 		<p lang="fi">Alla olevissa kaavoissa \(f\) ja \(g\) ovat muuttujasta \(x\) riippuvia integroituvia funktioita.
-			Integroimisvakiota ei ole merkitty näkyviin.</p>
+			Ensimmäistä kaavaa lukuun ottamatta integroimisvakiota ei ole merkitty näkyviin.</p>
 		<p lang="sv">I formlerna nedan är \(f\) och \(g\) integrerbara funktioner som beror på variabeln \(x\).
-			Integrationskonstanten har utelämnats.</p>
-		<p lang="en">In the formulas below, \(f\) and \(g\) are integrable functions of the variable \(x\). The constant
-			of integration is omitted.</p>
+			Utom i den första formeln har integrationskonstanten utelämnats.</p>
+		<p lang="en">In the formulas below, \(f\) and \(g\) are integrable functions of the variable \(x\). Except in the first formula, the constant of integration is omitted.</p>
 		<ul>
 			<li>\(\int{}{} 0 \mathrm{d}x=C\)</li>
 			<li lang="fi">Oletetaan, että \(k\) on reaaliluku. Tällöin \(\int{}{} k \mathrm{d}x=kx\).</li>
@@ -1910,11 +1922,11 @@
 		\[ \int_a^bf\left(x\right)\mathrm{d}x\ =\lim_{n\rightarrow\infty}\sum_{i=1}^n\Delta x\
 		f\left(t_i\right)=\bigg/_{\!\!\!\!\!a}^bF\left(x\right)=F\left(b\right)-F\left(a\right),\]
 
-		<p lang="fi">missä \(n\) on osavälien määrä, \(\Delta x\) on osavälien leveys ja \(t_i\) on mielivaltainen
+		<p lang="fi">missä \(F\) on funktion \(f\) integraalifunktio, \(n\) on osavälien määrä, \(\Delta x\) on osavälien leveys ja \(t_i\) on mielivaltainen
 			\(i\):nnen osavälin piste.</p>
-		<p lang="sv">där \(n\) är antalet delintervall, \(\Delta x\) är delintervallens bredd och \(t_i\) är en
+		<p lang="sv">där \(F\) är en integralfunktion till \(f\), \(n\) är antalet delintervall, \(\Delta x\) är delintervallens bredd och \(t_i\) är en
 			godtycklig punkt i det \(i\):te delintervallet.</p>
-		<p lang="en">where \(n\) is the number of subintervals and \(\Delta x\) is the width of the subintervals, with
+		<p lang="en">where \(F\) is an integral function of \(f\), \(n\) is the number of subintervals and \(\Delta x\) is the width of the subintervals, with
 			\(t_i\) being an arbitrary point in the \(i\)th subinterval.</p>
 
 		<h4 lang="fi" id="toc-math-lynn">Määrätylle integraalille pätee</h4>
@@ -1928,8 +1940,8 @@
 			<li>\(\int_a^bf\left(x\right)\mathrm{d}x = -\int_b^a f\left(x\right)\mathrm{d}x\)</li>
 			<li>\(\int_a^bf\left(x\right)\mathrm{d}x \ge \int_a^b g\left(x\right)\mathrm{d}x\), <span
 					lang="fi">jos</span><span lang="sv">om</span><span lang="en">if</span> \(f(x)\ge g(x)\) <span
-					lang="fi">integroimisvälillä</span><span lang="sv">i integrationsintervallet</span><span lang="en">on
-					the interval of integration</span></li>
+					lang="fi">integroimisvälillä ja \(a \le b\)</span><span lang="sv">i integrationsintervallet och \(a \le b\)</span><span lang="en">on
+					the interval of integration and \(a \le b\)</span></li>
 			<li>\(\int_a^bf'\left(x\right)g\left(x\right)\mathrm{d}x=\bigg/_{\!\!\!\!\!a}^bf\left(x\right)g\left(x\right)-\int_a^b
 				g'\left(x\right)f\left(x\right)\mathrm{d}x\)</li>
 			<li>\(\int_a^{\infty}f\left(x\right)\mathrm{d}x=\lim_{k\rightarrow\infty}\int_a^kf\left(x\right)\mathrm{d}x\)
@@ -1942,12 +1954,11 @@
 		<h3 lang="en" id="toc-math-beys">Numerical integration</h3>
 
 		<p lang="fi"><em>Simpsonin säännöllä</em> voidaan approksimoida määrättyä integraalia, kun integroitavan
-			funktion integraalifunktiota ei tunneta tai haluta käyttää. Jos \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\) ja \(n\) on parillinen,
+			funktion integraalifunktiota ei tunneta tai haluta käyttää. Jos \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\), \(x_i=a+ih\) ja \(n\) on parillinen,
 			niin tällöin pätee likimääräisesti:</p>
 		<p lang="sv"><em>Simpsons regel</em> kan användas för att approximera en bestämd integral då integralfunktionen till den
-			funktion som ska integreras inte är känd, eller om man inte vill använda den. Om \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\) och \(n\) är ett jämnt tal, gäller det approximativt att:</p>
-		<p lang="en"><em>Simpson's rule</em> can be used to approximate a definite integral when the antiderivative of
-			the integrand is unknown or not used. If \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\) and \(n\) is even, then
+			funktion som ska integreras inte är känd, eller om man inte vill använda den. Om \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\), \(x_i=a+ih\) och \(n\) är ett jämnt tal, gäller det approximativt att:</p>
+		<p lang="en"><em>Simpson's rule</em> can be used to approximate a definite integral when the integral function of the integrand is unknown or not used. If \(x_0=a\), \(x_n=b\), \(h=\frac{b-a}{n}\), \(x_i=a+ih\) and \(n\) is even, then
 			approximately:</p>
 		\[\int _{a}^{b}f(x)\mathrm{d}x\approx \frac
 		{h}{3}\left(f(x_0)+4f(x_1)+2f(x_2)+4f(x_3)+\cdots+4f(x_{n-1})+f(x_n)\right).\]
@@ -1970,20 +1981,20 @@
 		<h3 lang="fi" id="toc-math-dfgx">Diskreetti todennäköisyysjakauma</h3>
 		<h3 lang="sv" id="toc-math-dfgx">Diskret sannolikhetsfördelning</h3>
 		<h3 lang="en" id="toc-math-dfgx">Discrete probability distribution</h3>
-		<p lang="fi">Olkoon diskreetin satunnaismuuttujan \(X\) arvot \(x_1, \ldots, x_n\), huom. arvoja voi myös olla
-			ääretön määrä. Tällöin</p>
-		<p lang="sv">Anta att den diskreta stokastiska variabeln \(X\) antar värdena \(x_1, \ldots, x_n\). Obs. Det
-			kan finnas oändligt många värden. Då gäller att</p>
-		<p lang="en">Let the values of the discrete random variable \(X\) be \(x_1, \ldots, x_n\); note that there may
-			also be infinitely many values. Then</p>
+		<p lang="fi">Olkoot diskreetin satunnaismuuttujan \(X\) arvot \(x_1, \ldots, x_n\), huom. arvoja voi myös olla ääretön määrä,
+			jolloin alla olevat summat ovat sarjoja. Tällöin</p>
+		<p lang="sv">Anta att den diskreta stokastiska variabeln \(X\) antar värdena \(x_1, \ldots, x_n\). Obs. Det kan finnas oändligt många värden, och då är
+			summorna nedan serier. Då gäller att</p>
+		<p lang="en">Let the values of the discrete random variable \(X\) be \(x_1, \ldots, x_n\); note that there may also be infinitely many values,
+			in which case the sums below are series. Then</p>
 		<ul>
 			<li lang="fi">jakauman pistetodennäköisyyksien \(p_i\) summa on 1, eli \(\sum_{i=1}^np_i=1\).</li>
 			<li lang="sv">summan av fördelningens punktsannolikheter \(p_i\) är 1, dvs. \(\sum_{i=1}^np_i=1\).</li>
-			<li lang="en">the sum of the point probabilities \(p_i\) of the distribution is 1, that is,
+			<li lang="en">the sum of the probabilities \(p_i\) of the distribution is 1, that is,
 				\(\sum_{i=1}^np_i=1\).</li>
 
 			<li lang="fi">jakauman kertymäfunktio on \(P(X\le k)=\sum_{i:\,x_i\le k}p_i\).</li>
-			<li lang="sv">fördelningens kumulativa fördelningsfunktion är \(P(X\le k)=\sum_{i:\,x_i\le k}p_i\).</li>
+			<li lang="sv">fördelningsfunktionen är \(P(X\le k)=\sum_{i:\,x_i\le k}p_i\).</li>
 			<li lang="en">the cumulative distribution function of the distribution is \(P(X\le k)=\sum_{i:\,x_i\le k}p_i\).</li>
 
 			<li lang="fi">satunnaismuuttujan \(X\) odotusarvo \(E(X)\) tai \(\mu\) on \(\sum_{i=1}^n p_ix_i\).</li>
@@ -2015,14 +2026,14 @@
 					<li>
 						<span lang="fi">pistetodennäköisyys on</span>
 						<span lang="sv">punktsannolikheten är</span>
-						<span lang="en">the point probability is</span>
-						\(\binom{n}{k}p^k\left(1-p\right)^{n-k}\),
+						<span lang="en">the probability is</span>
+						\(P(X=k)=\binom{n}{k}p^k\left(1-p\right)^{n-k}\), \(k=0,1,\ldots,n\),
 					</li>
 					<li>\(\mu=np\),</li>
 					<li>\(\sigma=\sqrt{np\left(1-p\right)}\),</li>
 					<li>
-						<span lang="fi">kertymäfunktio</span>
-						<span lang="sv">den kumulativa fördelningsfunktionen är</span>
+						<span lang="fi">kertymäfunktio on</span>
+						<span lang="sv">fördelningsfunktionen är</span>
 						<span lang="en">the cumulative distribution function is</span>
 						\(P(X\le k)=\sum_{i=0}^{\lfloor k\rfloor}\binom{n}{i}p^i(1-p)^{n-i}\).
 					</li>
@@ -2039,16 +2050,16 @@
 					<li>
 						<span lang="fi">pistetodennäköisyys on</span>
 						<span lang="sv">punktsannolikheten är</span>
-						<span lang="en">the point probability is</span>
+						<span lang="en">the probability is</span>
 						\(P(X=k)=\left(1-p\right)^kp\), \(k=0,1,2,\ldots\),
 					</li>
 					<li>\(\mu=\frac{1-p}{p}\),</li>
 					<li>\(\sigma=\frac{\sqrt{1-p}}{p}\),</li>
 					<li>
-						<span lang="fi">kertymäfunktio</span>
-						<span lang="sv">den kumulativa fördelningsfunktionen är</span>
+						<span lang="fi">kertymäfunktio on</span>
+						<span lang="sv">fördelningsfunktionen är</span>
 						<span lang="en">the cumulative distribution function is</span>
-						\(P(X\le k)=1-(1-p)^{k+1}\).
+						\(P(X\le k)=1-(1-p)^{\lfloor k\rfloor+1}\), \(k\geq 0\).
 					</li>
 				</ul>
 			</li>
@@ -2057,32 +2068,33 @@
 		<h3 lang="fi" id="toc-math-gcyj">Jatkuva todennäköisyysjakauma</h3>
 		<h3 lang="sv" id="toc-math-gcyj">Kontinuerlig sannolikhetsfördelning</h3>
 		<h3 lang="en" id="toc-math-gcyj">Continuous probability distribution</h3>
-		<p lang="fi">Olkoon jatkuvan satunnaismuuttujan \(X\) arvojoukko \(I=[a{,}b]\), huom. \(a\) tai \(b\) voi olla
-			\(\infty\) tai \(-\infty\). Tällöin</p>
+		<p lang="fi">Olkoon jatkuvan satunnaismuuttujan \(X\) arvojoukko \(I=[a{,}b]\), huom. väli voi olla myös rajoittamaton,
+			jolloin \(a = -\infty\) tai \(b = \infty\) ja väli on vastaavasta päästä avoin. Tällöin</p>
 		<p lang="sv">Anta att den kontinuerliga stokastiska variabeln \(X\) antar värden i intervallet
-			\(I=\left[a{,}b\right]\). Obs. \(a\) eller \(b\) kan vara \(\infty\) eller \(-\infty\). Då gäller att</p>
-		<p lang="en">Let the set of possible values of the continuous random variable \(X\) be \(I=[a{,}b]\); note that
-			\(a\) or \(b\) may be \(\infty\) or \(-\infty\). Then</p>
+			\(I=[a{,}b]\). Obs. Intervallet kan också vara
+			obegränsat, dvs. \(a = -\infty\) eller \(b = \infty\), och då är intervallet öppet i motsvarande ände. Då gäller att</p>
+		<p lang="en">Let the set of possible values of the continuous random variable \(X\) be \(I=[a{,}b]\); note that the interval may also be
+			unbounded, that is, \(a = -\infty\) or \(b = \infty\), in which case it is open at that end. Then</p>
 
 		<ul>
-			<li lang="fi">satunnaismuuttujan tiheysfunktion arvot ovat epänegatiivisia ja
+			<li lang="fi">satunnaismuuttujan tiheysfunktion \(f\left(x\right)\) arvot ovat epänegatiivisia ja
 				\(\int_a^bf\left(x\right)\mathrm{d}x=1\).</li>
-			<li lang="sv">värdena för täthetsfunktionen \(f\left(x\right)\) för stokastiska variabeln är icke-negativa
+			<li lang="sv">värdena för täthetsfunktionen \(f\left(x\right)\) för den stokastiska variabeln är icke-negativa
 				och \(\int_a^bf\left(x\right)\mathrm{d}x=1\).</li>
-			<li lang="en">the values of the probability density function are non-negative and
+			<li lang="en">the values of the probability density function \(f\left(x\right)\) are non-negative and
 				\(\int_a^bf\left(x\right)\mathrm{d}x=1\).</li>
 
 			<li lang="fi">satunnaismuuttujan kertymäfunktio \(F(x)\) on \(P(X\le
 				x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
-			<li lang="sv">den (kumulativa) fördelningsfunktionen \(F(x)\) för den stokastiska variabeln är \(P(X\le
+			<li lang="sv">fördelningsfunktionen \(F(x)\) för den stokastiska variabeln är \(P(X\le
 				x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
 			<li lang="en">the cumulative distribution function \(F(x)\) is \(P(X\le
 				x)=\int_a^xf\left(t\right)\mathrm{d}t\).</li>
 
 			<li lang="fi">jos \(A=\left[c, d\right] \subset I\), niin todennäköisyys \(P\left(A\right)\) on
 				\(\int_c^df\left(x\right)\mathrm{d}x=F\left(d\right)-F\left(c\right)\).</li>
-			<li lang="sv">om \(A=\left[c, d\right] \subset I\), så är sannolikheten
-				\(P\left(A\right)=\int_c^df\left(x\right)\mathrm{d}x=F\left(d\right)-F\left(c\right)\).</li>
+			<li lang="sv">om \(A=\left[c, d\right] \subset I\), så är sannolikheten \(P\left(A\right)\) lika med
+				\(\int_c^df\left(x\right)\mathrm{d}x=F\left(d\right)-F\left(c\right)\).</li>
 			<li lang="en">if \(A=\left[c, d\right] \subset I\), then the probability \(P\left(A\right)\) is
 				\(\int_c^df\left(x\right)\mathrm{d}x=F\left(d\right)-F\left(c\right)\).</li>
 
@@ -2108,9 +2120,9 @@
 				<span lang="sv">om \(X\) är likformigt fördelad, så gäller att</span>
 				<span lang="en">if \(X\) has a uniform distribution, then</span>
 				<ul>
-					<li lang="fi">tiheysfunktio on \(\frac{1}{b-a}\),</li>
-					<li lang="sv">täthetsfunktionen är \(\frac{1}{b-a}\),</li>
-					<li lang="en">the probability density function is \(\frac{1}{b-a}\),</li>
+					<li lang="fi">tiheysfunktio on \(\frac{1}{b-a}\), missä \(a\le x\le b\) ja \(a < b\),</li>
+					<li lang="sv">täthetsfunktionen är \(\frac{1}{b-a}\), där \(a\le x\le b\) och \(a < b\),</li>
+					<li lang="en">the probability density function is \(\frac{1}{b-a}\), where \(a\le x\le b\) and \(a < b\),</li>
 					<li>\(\mu=\frac{a+b}{2}\),</li>
 					<li>\(\sigma=\frac{b-a}{2\sqrt{3}}\),</li>
 					<li>\(F(x)=P(X\le x)=\frac{x-a}{b-a}\), \(a\le x\le b\).</li>
@@ -2126,13 +2138,13 @@
 					<li lang="en">the probability density function is \(ae^{-ax}\), where \(a>0\) and \(x\geq 0\),</li>
 					<li>\(\mu=\frac{1}{a}\),</li>
 					<li>\(\sigma=\frac{1}{a}\),</li>
-					<li>\(F(x)=P(X\le x)=1-e^{-\frac{1}{\mu}x}\), \(x\geq 0\).</li>
+					<li>\(F(x)=P(X\le x)=1-e^{-ax}\), \(x\geq 0\).</li>
 				</ul>
 			</li>
 			<li>
-				<span lang="fi">jos \(X\) on normaalijakautunut, eli \(X\sim\mathrm{N}\left(\mu{,}\sigma\right)\), niin</span>
-				<span lang="sv">om \(X\) är normalfördelad, dvs. \(X\sim\mathrm{N}\left(\mu{,}\sigma\right)\), så gäller att</span>
-				<span lang="en">if \(X\) is normally distributed, that is, \(X\sim\mathrm{N}\left(\mu{,}\sigma\right)\), then</span>
+				<span lang="fi">jos \(X\) on normaalijakautunut, eli \(X\sim\mathrm{N}\left(\mu{,}\sigma\right)\), missä \(\sigma > 0\), niin</span>
+				<span lang="sv">om \(X\) är normalfördelad, dvs. \(X\sim\mathrm{N}\left(\mu{,}\sigma\right)\), där \(\sigma > 0\), så gäller att</span>
+				<span lang="en">if \(X\) is normally distributed, that is, \(X\sim\mathrm{N}\left(\mu{,}\sigma\right)\), where \(\sigma > 0\), then</span>
 				<ul>
 					<li>
 						<span lang="fi">tiheysfunktio on</span>
@@ -2187,7 +2199,7 @@
 				</ul>
 			</li>
 		</ul>
-		<h3 lang="fi" id="toc-math-mjhi">Standardoidun normaalijakauman kertymäfunktion arvoja</h3>
+		<h3 lang="fi" id="toc-math-mjhi">Standardinormaalijakauman kertymäfunktion arvoja</h3>
 		<h3 lang="sv" id="toc-math-mjhi">Värden för fördelningsfunktionen för den standardiserade normalfördelningen</h3>
 		<h3 lang="en" id="toc-math-mjhi">Values of the cumulative distribution function of the standard normal distribution</h3>
 
